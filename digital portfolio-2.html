@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f5f5f5;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem 2rem;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover { color: #ff9800; }
+
+    /* Profile Card */
+    .profile {
+      text-align: center;
+      padding: 2rem;
+    }
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 3px solid #ff9800;
+    }
+    .profile h1 { margin-top: 1rem; }
+    .profile p { color: #666; }
+
+    #about{ 
+  background: gray; 
+   }
+
+
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    section h2 {
+      margin-bottom: 1rem;
+      color: #ff9800;
+    }
+     #projects{ 
+  background: gray; 
+   }
+
+
+    /* Card Layout */
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      margin: 1rem 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    form {
+   max-width: 400px; margin: auto; text-align: center;
+  }
+   input, textarea { 
+  width: 100%; padding: 10px; margin: 10px 0; border: 1px solid grey; border-radius: 5px; 
+}
+button {
+   background: #333; color: #fff; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer; 
+  }
+button:hover { 
+  background: yellow; 
+}
+
+    footer {
+      text-align: center;
+      background: #222;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>My Digital Portfolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Profile -->
+  <section class="profile">
+    <img src="C:\Users\pavia\OneDrive\Desktop\nm week course\dharshini.jpg" alt="Profile Picture">
+    <h1>DHARSHINI S</h1>
+    <p>Hello I'm DHARSHINI Full Stack Web Developer | JavaScript | React | Node.js</p>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am a passionate web developer with a love for creating interactive and responsive websites. My goal is to build digital experiences that are both functional and visually appealing.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>React, Node.js, Express</li>
+        <li>MongoDB, MySQL</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>To-Do App</h3>
+      <p>A simple app to manage tasks using HTML, CSS, and JavaScript.</p>
+    </div>
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>A responsive personal portfolio built with modern web technologies.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="formMessage" style="color:green; font-weight:bold;"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 DHARSHINI| All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
